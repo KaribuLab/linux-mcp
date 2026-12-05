@@ -83,7 +83,7 @@ El script es idempotente. Re-ejecutarlo:
 - [Runbook de systemd (pasos manuales)](install-systemd.md) — referencia, no necesitás seguirlo si usás el one-liner.
 - [Unidad de referencia](https://github.com/KaribuLab/linux-mcp/blob/main/deploy/systemd/linux-mcp.service) — config de deploy versionada en el repo.
 - [Comandos](https://github.com/KaribuLab/linux-mcp/blob/main/docs/commands/) — `serve`, `auth`.
-- [Agentes MCP](https://github.com/KaribuLab/linux-mcp/blob/main/docs/agents/) — configuración por cliente (Claude Code, Codex CLI, OpenCode, Inspector).
+- [Agentes MCP](https://github.com/KaribuLab/linux-mcp/blob/main/docs/agents/) — configuración por cliente (Claude Code, Codex CLI, OpenCode, Pi, Inspector).
 
 ## Troubleshooting
 

@@ -59,6 +59,7 @@ Cómo configurar cada cliente MCP contra el servidor, con túnel SSH y token bea
 | Claude Code | [agents/claude.md](agents/claude.md) |
 | Codex CLI | [agents/codex.md](agents/codex.md) |
 | OpenCode | [agents/opencode.md](agents/opencode.md) |
+| Pi | [agents/pi.md](agents/pi.md) |
 
 ## Runbooks
 

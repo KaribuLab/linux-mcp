@@ -122,6 +122,7 @@ No hace falta configurar `--cors`: el Inspector llega al servidor a través de s
 | Claude Code | [docs/agents/claude.md](docs/agents/claude.md) |
 | Codex CLI | [docs/agents/codex.md](docs/agents/codex.md) |
 | OpenCode | [docs/agents/opencode.md](docs/agents/opencode.md) |
+| Pi | [docs/agents/pi.md](docs/agents/pi.md) |
 
 Como el servidor solo escucha en loopback, el acceso remoto es por túnel SSH:
 
