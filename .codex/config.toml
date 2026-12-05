@@ -1,0 +1,3 @@
+[mcp_servers.linux-mcp]
+url = "http://localhost:5000"
+bearer_token_env_var = "LINUX_MCP_TOKEN"
