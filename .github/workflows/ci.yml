@@ -99,11 +99,12 @@ jobs:
     permissions:
       contents: write
       id-token: write
-      # Necesario cuando el push a main incluye cambios a .github/workflows/*:
-      # sin esto, git push del tag falla con
-      # "refusing to allow a GitHub App to create or update workflow … without
-      # workflows permission" y gh release create --verify-tag aborta.
-      workflows: write
+      # NOTA: GITHUB_TOKEN NO admite el scope `workflows`. Si el push a main
+      # incluye cambios a .github/workflows/*, `git push` del tag falla con
+      # "refusing to allow a GitHub App to create or update workflow …".
+      # Mitigación: no mezclar commits que tocan workflows con feat/fix que
+      # deban liberar; si ocurre, crear el tag/release a mano (credenciales
+      # de usuario sí tienen el scope) y el siguiente run hará should_release=false.
     concurrency:
       group: release-main
       cancel-in-progress: false
