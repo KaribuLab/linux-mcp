@@ -49,6 +49,8 @@ cmd/linux-mcp/main.go
 | [`ps_grep`](tools/ps_grep.md) | Procesos filtrados (`ps \| grep`; meta + markdown) | `internal/tool/ps_grep.go` |
 | [`ss`](tools/ss.md) | Listar sockets vía netlink (meta + markdown, `show*`) | `internal/tool/ss.go` |
 | [`ss_grep`](tools/ss_grep.md) | Sockets filtrados (meta + markdown) | `internal/tool/ss_grep.go` |
+| [`journalctl`](tools/journalctl.md) | Ejecuta `journalctl` con argv cerrado (salida acotada) | `internal/tool/journalctl.go` |
+| [`systemctl`](tools/systemctl.md) | Ejecuta `systemctl` con un enum cerrado de comandos | `internal/tool/systemctl.go` |
 
 ## Agentes
 

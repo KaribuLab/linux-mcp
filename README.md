@@ -144,6 +144,8 @@ ssh -N -L 5000:127.0.0.1:5000 usuario@host-del-servicio
 | `ps_grep` | Filtra filas de `ps` server-side | [docs/tools/ps_grep.md](docs/tools/ps_grep.md) |
 | `ss` | Lista sockets vía netlink (defaults LISTEN/inet; columnas `show*`) | [docs/tools/ss.md](docs/tools/ss.md) |
 | `ss_grep` | Filtra filas de `ss` server-side | [docs/tools/ss_grep.md](docs/tools/ss_grep.md) |
+| `journalctl` | Ejecuta `journalctl` con argumentos tipados (tope 100 líneas y 64 KiB) | [docs/tools/journalctl.md](docs/tools/journalctl.md) |
+| `systemctl` | Consulta `systemctl` (status, list-units, is-active, is-enabled). No muta units | [docs/tools/systemctl.md](docs/tools/systemctl.md) |
 
 Índice y convención de documentación: [docs/README.md](docs/README.md).
 

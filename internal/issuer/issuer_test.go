@@ -224,6 +224,22 @@ func TestInvalidTTLRejected(t *testing.T) {
 	}
 }
 
+func TestArbitraryScopeIsIgnored(t *testing.T) {
+	path, signer := startServer(t, time.Hour)
+
+	resp := request(t, path, `{"ttl":"5m","scope":"mcp:admin"}`)
+	if resp.Error != "" {
+		t.Fatalf("issuance failed: %s", resp.Error)
+	}
+	grant, err := signer.Verify(resp.Token)
+	if err != nil {
+		t.Fatalf("Verify: %v", err)
+	}
+	if grant.Scope != token.ScopeRead {
+		t.Errorf("scope = %q, want %q", grant.Scope, token.ScopeRead)
+	}
+}
+
 func TestMalformedRequestRejected(t *testing.T) {
 	path, _ := startServer(t, time.Hour)
 

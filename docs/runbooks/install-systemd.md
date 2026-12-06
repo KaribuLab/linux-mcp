@@ -243,6 +243,19 @@ sudo rm -f /usr/local/bin/linux-mcp
 # opcional: sudo userdel mcp-agent && sudo groupdel mcp-admin
 ```
 
+## 9. Tools `journalctl` y `systemctl`
+
+El binario registra estas dos tools siempre. Ejecutan los comandos `journalctl` y `systemctl` con argumentos acotados. La unit de referencia no gana flags ni grupos nuevos.
+
+Para que `mcp-agent` lea el journal del sistema, agregalo al grupo `systemd-journal` y reiniciá el servicio (el reinicio invalida los tokens):
+
+```bash
+sudo usermod -aG systemd-journal mcp-agent
+sudo systemctl restart linux-mcp.service
+```
+
+`journalctl` y las consultas de `systemctl` (`status`, `list-units`, `list-unit-files`, `is-active`, `is-enabled`) funcionan con el token de `linux-mcp auth`. `start`, `stop`, `restart` y `reload` no están en la tool: el servidor sigue siendo de solo lectura.
+
 ## Troubleshooting
 
 | Síntoma | Causa probable | Qué hacer |

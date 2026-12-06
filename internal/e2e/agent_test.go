@@ -249,7 +249,7 @@ func TestPsAndSsToolsAreRegistered(t *testing.T) {
 		byName[tl.Name] = tl
 	}
 
-	for _, name := range []string{"ps", "ps_grep", "ss", "ss_grep"} {
+	for _, name := range []string{"ps", "ps_grep", "ss", "ss_grep", "journalctl", "systemctl"} {
 		tl, ok := byName[name]
 		if !ok {
 			t.Fatalf("%s tool not registered", name)
